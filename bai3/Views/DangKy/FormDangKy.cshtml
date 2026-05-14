@@ -1,0 +1,73 @@
+﻿@model bai3.Models.SinhVienModel
+
+<div class="container mt-5">
+
+    <div class="card p-4 shadow">
+
+        <h2 class="text-center mb-4">
+            ĐĂNG KÝ CHUYÊN NGÀNH
+        </h2>
+
+        <form asp-action="KetQuaDangKy"
+              method="post">
+
+            <div class="mb-3">
+
+                <label>Mã sinh viên</label>
+
+                <input asp-for="MaSV"
+                       class="form-control" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label>Họ tên</label>
+
+                <input asp-for="TenSinhVien"
+                       class="form-control" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label>Điểm trung bình</label>
+
+                <input asp-for="GPA"
+                       class="form-control" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label>Chuyên ngành</label>
+
+                <select asp-for="NganhHoc"
+                        class="form-select">
+
+                    <option value="CNPM">CNPM</option>
+
+                    <option value="HTTT">HTTT</option>
+
+                    <option value="ANM">ANM</option>
+
+                    <option value="TTNT">TTNT</option>
+
+                    <option value="MMT">MMT</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit"
+                    class="btn btn-success w-100">
+
+                Đăng ký
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

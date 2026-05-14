@@ -1,0 +1,34 @@
+﻿@model bai3.Models.SinhVienModel
+
+<div class="container mt-5">
+
+    <div class="alert alert-success shadow">
+
+        <h2>Đăng ký thành công</h2>
+
+        <hr />
+
+        <p>
+            MSSV:
+            <strong>@Model.MaSV</strong>
+        </p>
+
+        <p>
+            Họ tên:
+            <strong>@Model.TenSinhVien</strong>
+        </p>
+
+        <p>
+            Ngành:
+            <strong>@Model.NganhHoc</strong>
+        </p>
+
+        <p>
+            Có
+            <strong>@ViewBag.SoLuong</strong>
+            sinh viên cùng ngành.
+        </p>
+
+    </div>
+
+</div>
